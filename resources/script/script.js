@@ -1,18 +1,19 @@
-function buscarPost(id) {
-  const url = 'https://jsonplaceholder.typicode.com/posts/' + ID;
+
+async function buscarPost(id) {
+  const url = 'https://jsonplaceholder.typicode.com/posts/' + id;
 
   try {
-    const resposta = fetch(url);
+    const resposta = await fetch(url);
 
-    if (resposta.ok) {
+    if (!resposta.ok) {
       throw new Error('Erro ao buscar post');
     }
 
-    const post = resposta.json;
+    const post = await resposta.json();
 
-    console.log('Título: ' + post.titulo);
+    console.log('Título: ' + post.title);
 
-  } catch {
+  } catch (erro) {
     console.error('Falha:', erro.message);
   }
 }
