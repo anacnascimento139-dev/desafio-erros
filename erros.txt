@@ -1,0 +1,13 @@
+LINHA 1 AO 2: ID maiúsculo. Foi usado ID, mas o parâmetro da função é id. JavaScript diferencia letras maiúsculas de minúsculas. Também está faltando o async antes da função.
+
+LINHA 5: Falta de await no fetch. É necessário esperar a resposta da requisição.
+
+LINHA 7: Condição invertida. Foi usado if (resposta.ok), mas o correto é if (!resposta.ok).
+
+LINHA 11: Falta de await no JSON. É necessário esperar a conversão da resposta.
+
+LINHA 11: Falta de parênteses em json(). Foi escrito resposta.json em vez de resposta.json().
+
+LINHA 13: Propriedade incorreta. Foi usado post.titulo, mas o correto é post.title.
+
+LINHA 15 AO 16: Erro no catch. A variável erro não foi declarada. É necessário colocar catch (erro).
